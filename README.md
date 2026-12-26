@@ -1,9 +1,9 @@
-# Cover Style Atlas
+# Cover Style Atlas · 硬核且朋克
 
 **66 design styles. One page each. Every preview uses the same demo content, so you can see what a style really changes.**  
 **66 种设计风格，一份指南 + 一张全页预览。所有预览都套用同一份「工程清单首页 × 叙事作坊」样板。**
 
-A design reference for humans and AI builders: pick a direction, open its one-page guide, and apply its layout, type, material and interaction rules to your own page — not just its colours.
+[ntymowu/cover-style-hardcore-punk](https://github.com/ntymowu/cover-style-hardcore-punk) · A design reference for humans and AI builders: pick a direction, open its one-page guide, and apply its layout, type, material and interaction rules to your own page — not just its colours.
 
 [![66 cover design styles ranked from strongest to quietest](overview-thumb.jpg)](overview.png)
 
