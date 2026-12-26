@@ -64,7 +64,7 @@
 先在 GitHub 建**空**仓库（同样不要初始化 README）；然后：
 
 ```bash
-cd "/Users/mowuyu/Documents/deepseek-harness/叙事工作室/视频创作素材库/封面设计/cover-style-hardcore-punk"
+cd "/Users/mowuyu/Documents/deepseek-harness/default-workspace/视觉设计指标/封面设计/cover-style-hardcore-punk"
 git init -b main
 git add .
 git commit -m "Add Cover Style Atlas: 66 styles, guides and previews"
