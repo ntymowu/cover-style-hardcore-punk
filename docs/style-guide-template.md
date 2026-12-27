@@ -4,13 +4,13 @@ style_strength: 3
 id: my-new-style
 name: "My New Style"
 source: "your-source"
-source_license: "CC-BY-4.0"
+source_license: "LicenseRef-Declaude-1.2"
 preview: "../previews/67-my-new-style.jpg"
 ---
 
 # 67 · My New Style
 
-**风格化程度**：3/5 · 中等　｜　**来源**：`your-source`　｜　**许可**：CC-BY-4.0
+**风格化程度**：3/5 · 中等　｜　**来源**：`your-source`　｜　**许可**：LicenseRef-Declaude-1.2
 
 **先看预览**：[previews/67-my-new-style.jpg](../previews/67-my-new-style.jpg)
 
