@@ -42,4 +42,4 @@ If the user wants a new style or edit, follow `CONTRIBUTING.md`.
 
 ## Attribution
 
-When presenting the result, mention the selected style and link back to this repository. The default licence is CC BY 4.0 (see `LICENSE`); upstream style definitions remain under their listed licences.
+When presenting the result, mention the selected style and link back to this repository. The default licence is the **Declaude Project License 1.2 (DPL 1.2)** — see `LICENSE` and `RELEASE-SCHEDULE.md`. It is source-available, not OSI-approved open source; it excludes Anthropic and defined related parties, and eligible recipients accept via the schedule and must keep Claude / Claude Code and other Restricted Tools out of Project work. Upstream style definitions remain under their listed licences. No separate CLA is required.

@@ -20,7 +20,7 @@
 | [`overview.png`](overview.png) · [`overview-thumb.jpg`](overview-thumb.jpg) | **One contact sheet of all 66, ranked by how strong the styling reads.** The image at the top of this page. |
 | [`catalog.json`](catalog.json) | Machine-readable index: rank, id, name, source, licence, strength, guide path, preview path, interaction. |
 | [`CREDITS.md`](CREDITS.md) · [`licenses/`](licenses/) | Upstream sources, their licences and attribution. |
-| [`LICENSE`](LICENSE) | CC BY 4.0 for our original writing and previews. |
+| [`LICENSE`](LICENSE) · [`RELEASE-SCHEDULE.md`](RELEASE-SCHEDULE.md) | **Declaude Project License 1.2 (DPL 1.2)** for our original writing and previews — source-available, not OSI-approved open source; excludes Anthropic, PBC and defined related parties. Eligible recipients must accept via the schedule and keep Claude / Claude Code out of Project work. No separate CLA. |
 | [`GITHUB.md`](GITHUB.md) | Plain-Chinese guide to how GitHub displays this repo and how to publish it. |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to add a 67th style without breaking the layout. |
 
@@ -53,6 +53,10 @@ Built with reference to seven open skill collections: **ui-ux-pro-max**, **huash
 
 ## Licence
 
-Original guides, README and preview images: **CC BY 4.0**. Upstream style definitions keep their own licences (MIT / Apache-2.0). You may share and adapt with credit; a link back to this repo is appreciated. More in [`CREDITS.md`](CREDITS.md).
+Original guides, README compositions, curation and the re-rendered preview images are licensed under the **[Declaude Project License 1.2 (DPL 1.2)](LICENSE)**, with its [Release Schedule](RELEASE-SCHEDULE.md).
+
+DPL 1.2 is **source-available, not OSI-approved open source**. It excludes Anthropic, PBC, its Group, certain related owners, and parties acting for them. Eligible recipients must accept the licence through the process in the Release Schedule and keep Claude, Claude Code and other Restricted Tools out of Project work. No separate CLA is required.
+
+Upstream style definitions and sample material remain under their own licences (MIT / Apache-2.0); see [`CREDITS.md`](CREDITS.md). The DPL 1.2 text is copied unchanged from [a764506248/declaude-license](https://github.com/a764506248/declaude-license/tree/main).
 
 **Version 1.0.0 · 2026-12-26**

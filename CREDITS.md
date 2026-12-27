@@ -33,8 +33,14 @@ Some style names refer to public design languages or companies (e.g. Airbnb, Git
 
 The build directions were self-reviewed with the method from [heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0; licence copy: [`unslop-CC-BY-4.0.txt`](licenses/unslop-CC-BY-4.0.txt)) to catch generic AI “slop” choices. The audit note lives in the parent project; its conclusion: 27 of 30 new samples passed as-is, 3 needed light-slop cleanup (Stripe hue gradient/purple shadow, GitHub green glow, Framer radial wash/blue glow). We kept Apple Health's five-ring data encoding, Editable's contour map lines and Campaign's hard-shadow print offset for documented reasons.
 
-## A note on the source licences
+## A note on the licences
 
-MIT and Apache-2.0 permit reuse with attribution. Their original licence texts are included verbatim in `licenses/`. Our default license for original content is **CC BY 4.0** (see [`LICENSE`](LICENSE)). If you reuse upstream style definitions, keep their attribution and follow their terms in addition to ours.
+MIT and Apache-2.0 permit reuse with attribution. Their original licence texts are included verbatim in `licenses/`.
 
-— Curated 2026-12-26.
+Our original content — guides, README composition, curation, page builds and re-rendered previews — is licensed under the **[Declaude Project License 1.2 (DPL 1.2)](LICENSE)**; the [Release Schedule](RELEASE-SCHEDULE.md) identifies the release, included material, acceptance process and private notice contact.
+
+DPL 1.2 is **source-available, not OSI-approved open source**. It excludes Anthropic, PBC, its Group, certain related owners and parties acting for them, and it prohibits using Claude, Claude Code or other Restricted Tools for Project work. Eligible recipients must accept the terms through the Release Schedule. **No separate CLA is required.** The licence text is copied unchanged from [a764506248/declaude-license](https://github.com/a764506248/declaude-license/tree/main).
+
+The upstream style definitions and sample material remain under the licences listed above. If you reuse them, keep their attribution and follow their terms in addition to our licence.
+
+— Curated 2026-12-26. DPL adopted 2026-12-27.
